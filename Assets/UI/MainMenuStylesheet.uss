@@ -1,0 +1,25 @@
+:root {
+}
+
+.menu-button {
+    -unity-background-scale-mode: scale-to-fit;
+    transition-duration: 0.2s;
+}
+
+.menu-button:hover {
+    scale: 1.1 1.1;
+}
+.popup-info {
+    width: 320px;
+    height: 240px;
+    background-color: white;
+    border-radius: 10px;
+    align-items: center;
+    justify-content: center;
+}
+
+.popup-img {
+    width: 100%;
+    height: 100%;
+   unity-background-image-scale-mode: scale-to-fit;
+}

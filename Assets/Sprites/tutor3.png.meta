@@ -1,0 +1,4966 @@
+fileFormatVersion: 2
+guid: 71a580155ae98424aa4cc2db8538fe55
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4378684286573508379
+    second: tutor3_0
+  - first:
+      213: -2008134050620839544
+    second: tutor3_1
+  - first:
+      213: -6861361690748173682
+    second: tutor3_2
+  - first:
+      213: -5317322412408469400
+    second: tutor3_3
+  - first:
+      213: 5945705591870019874
+    second: tutor3_4
+  - first:
+      213: -3380729999141458797
+    second: tutor3_5
+  - first:
+      213: 8916344324986461991
+    second: tutor3_6
+  - first:
+      213: 3114836243166098798
+    second: tutor3_7
+  - first:
+      213: -6814680830162704730
+    second: tutor3_8
+  - first:
+      213: 3396373284519576262
+    second: tutor3_9
+  - first:
+      213: -6818742943119338404
+    second: tutor3_10
+  - first:
+      213: 5690970963425525100
+    second: tutor3_11
+  - first:
+      213: -1915153203194409270
+    second: tutor3_12
+  - first:
+      213: 1637260349097279543
+    second: tutor3_13
+  - first:
+      213: 5817729705300030617
+    second: tutor3_14
+  - first:
+      213: -4733087645223760181
+    second: tutor3_15
+  - first:
+      213: -6006494003260456598
+    second: tutor3_16
+  - first:
+      213: 5072497065152565664
+    second: tutor3_17
+  - first:
+      213: 2171578644904283356
+    second: tutor3_18
+  - first:
+      213: -8433226825907028615
+    second: tutor3_19
+  - first:
+      213: -3228738505913104844
+    second: tutor3_20
+  - first:
+      213: 8988142642300357547
+    second: tutor3_21
+  - first:
+      213: -7680501251205393151
+    second: tutor3_22
+  - first:
+      213: -7090532616853792776
+    second: tutor3_23
+  - first:
+      213: 4081216344851249839
+    second: tutor3_24
+  - first:
+      213: 668866532205809951
+    second: tutor3_25
+  - first:
+      213: -5815648944222902620
+    second: tutor3_26
+  - first:
+      213: -482063714350041825
+    second: tutor3_27
+  - first:
+      213: 362191361136567076
+    second: tutor3_28
+  - first:
+      213: -309749997215705278
+    second: tutor3_29
+  - first:
+      213: -1218095089476873967
+    second: tutor3_30
+  - first:
+      213: -2822807059043367212
+    second: tutor3_31
+  - first:
+      213: -4155837404012701149
+    second: tutor3_32
+  - first:
+      213: 9141516648062280371
+    second: tutor3_33
+  - first:
+      213: 3052655535525848302
+    second: tutor3_34
+  - first:
+      213: -7349015358276087459
+    second: tutor3_35
+  - first:
+      213: 7808888799890593124
+    second: tutor3_36
+  - first:
+      213: -17349313039552470
+    second: tutor3_37
+  - first:
+      213: -7753217204518908414
+    second: tutor3_38
+  - first:
+      213: 4156762214726566277
+    second: tutor3_39
+  - first:
+      213: -1830137195257775314
+    second: tutor3_40
+  - first:
+      213: 394302301865188140
+    second: tutor3_41
+  - first:
+      213: -2889443770631026197
+    second: tutor3_42
+  - first:
+      213: 6760879039245230299
+    second: tutor3_43
+  - first:
+      213: 479681037742525957
+    second: tutor3_44
+  - first:
+      213: 2843074642279842357
+    second: tutor3_45
+  - first:
+      213: 5281900227262638555
+    second: tutor3_46
+  - first:
+      213: -5016281193402503458
+    second: tutor3_47
+  - first:
+      213: -2112859301480336213
+    second: tutor3_48
+  - first:
+      213: -6585445096599798324
+    second: tutor3_49
+  - first:
+      213: 8294545974692310565
+    second: tutor3_50
+  - first:
+      213: -6798867629139495951
+    second: tutor3_51
+  - first:
+      213: 6560113334872468331
+    second: tutor3_52
+  - first:
+      213: -6764885643249391026
+    second: tutor3_53
+  - first:
+      213: -126276373725265945
+    second: tutor3_54
+  - first:
+      213: -9105074499537144721
+    second: tutor3_55
+  - first:
+      213: 4256932775560436242
+    second: tutor3_56
+  - first:
+      213: -4963878654801071353
+    second: tutor3_57
+  - first:
+      213: -6477673101841588508
+    second: tutor3_58
+  - first:
+      213: -5858758861311786244
+    second: tutor3_59
+  - first:
+      213: 8894926277188241408
+    second: tutor3_60
+  - first:
+      213: -8680746159817315473
+    second: tutor3_61
+  - first:
+      213: -2137954149722201161
+    second: tutor3_62
+  - first:
+      213: -4641195890379840781
+    second: tutor3_63
+  - first:
+      213: -2226475093315381774
+    second: tutor3_64
+  - first:
+      213: 4299814000472366451
+    second: tutor3_65
+  - first:
+      213: 4158830411383953936
+    second: tutor3_66
+  - first:
+      213: 9094321038996986297
+    second: tutor3_67
+  - first:
+      213: 232365759819064091
+    second: tutor3_68
+  - first:
+      213: 809325316087460997
+    second: tutor3_69
+  - first:
+      213: 3198341596254551599
+    second: tutor3_70
+  - first:
+      213: 1270339507218362990
+    second: tutor3_71
+  - first:
+      213: 2916728331664024265
+    second: tutor3_72
+  - first:
+      213: -7401708088081189781
+    second: tutor3_73
+  - first:
+      213: 2327138102631291715
+    second: tutor3_74
+  - first:
+      213: 5258433412085023368
+    second: tutor3_75
+  - first:
+      213: 5101585311281388266
+    second: tutor3_76
+  - first:
+      213: 2062262382464211177
+    second: tutor3_77
+  - first:
+      213: -7230261208664241070
+    second: tutor3_78
+  - first:
+      213: 6053101566050374704
+    second: tutor3_79
+  - first:
+      213: 759129682868713822
+    second: tutor3_80
+  - first:
+      213: -3936059120235764468
+    second: tutor3_81
+  - first:
+      213: -260750741213875445
+    second: tutor3_82
+  - first:
+      213: -3961653305932031720
+    second: tutor3_83
+  - first:
+      213: 5968635815665534404
+    second: tutor3_84
+  - first:
+      213: -4593262449965115212
+    second: tutor3_85
+  - first:
+      213: -4250298721102719058
+    second: tutor3_86
+  - first:
+      213: -6653352572603942444
+    second: tutor3_87
+  - first:
+      213: -442826192451230971
+    second: tutor3_88
+  - first:
+      213: -247190262849820224
+    second: tutor3_89
+  - first:
+      213: 4548321639730111244
+    second: tutor3_90
+  - first:
+      213: 455392246483330331
+    second: tutor3_91
+  - first:
+      213: -1727752205726305288
+    second: tutor3_92
+  - first:
+      213: -1566877781139827035
+    second: tutor3_93
+  - first:
+      213: -3265397678725345262
+    second: tutor3_94
+  - first:
+      213: 1144381040190080874
+    second: tutor3_95
+  - first:
+      213: 286781103648398886
+    second: tutor3_96
+  - first:
+      213: -7524546992393052118
+    second: tutor3_97
+  - first:
+      213: 9156555185818764918
+    second: tutor3_98
+  - first:
+      213: -5423212518829632628
+    second: tutor3_99
+  - first:
+      213: 3848164844994121247
+    second: tutor3_100
+  - first:
+      213: 751508798347808219
+    second: tutor3_101
+  - first:
+      213: -4533562251285116831
+    second: tutor3_102
+  - first:
+      213: -4844228423390438460
+    second: tutor3_103
+  - first:
+      213: 4963513067737439785
+    second: tutor3_104
+  - first:
+      213: -8565947748967063900
+    second: tutor3_105
+  - first:
+      213: -7267996572441268371
+    second: tutor3_106
+  - first:
+      213: -8969810282732767677
+    second: tutor3_107
+  - first:
+      213: -2146745337677656861
+    second: tutor3_108
+  - first:
+      213: -5228507576056189222
+    second: tutor3_109
+  - first:
+      213: 9093624820189575294
+    second: tutor3_110
+  - first:
+      213: 6027802610582788747
+    second: tutor3_111
+  - first:
+      213: -4230592082320739395
+    second: tutor3_112
+  - first:
+      213: 2908973170241266
+    second: tutor3_113
+  - first:
+      213: -3876832692463360810
+    second: tutor3_114
+  - first:
+      213: -23391659002382783
+    second: tutor3_115
+  - first:
+      213: 8776399854035215872
+    second: tutor3_116
+  - first:
+      213: -5607008151412082819
+    second: tutor3_117
+  - first:
+      213: -2010109308876841481
+    second: tutor3_118
+  - first:
+      213: 2112210310393245836
+    second: tutor3_119
+  - first:
+      213: -1523846243824762015
+    second: tutor3_120
+  - first:
+      213: 1544136192595313352
+    second: tutor3_121
+  - first:
+      213: 387653299773779969
+    second: tutor3_122
+  - first:
+      213: 8015085381311164425
+    second: tutor3_123
+  - first:
+      213: -4370056811319791216
+    second: tutor3_124
+  - first:
+      213: -3707300402645550942
+    second: tutor3_125
+  - first:
+      213: -8085453935230584108
+    second: tutor3_126
+  - first:
+      213: -8250003997776699285
+    second: tutor3_127
+  - first:
+      213: 6992459055999789150
+    second: tutor3_128
+  - first:
+      213: 3872240301651306204
+    second: tutor3_129
+  - first:
+      213: 9107199329636084874
+    second: tutor3_130
+  - first:
+      213: -6788570687553648998
+    second: tutor3_131
+  - first:
+      213: -6391177004375395171
+    second: tutor3_132
+  - first:
+      213: -5037471214558364326
+    second: tutor3_133
+  - first:
+      213: 2498982350830748501
+    second: tutor3_134
+  - first:
+      213: 5314096758099765592
+    second: tutor3_135
+  - first:
+      213: 6147498590371832952
+    second: tutor3_136
+  - first:
+      213: -7030695035153646136
+    second: tutor3_137
+  - first:
+      213: 5542116840890716393
+    second: tutor3_138
+  - first:
+      213: 3712871986169317862
+    second: tutor3_139
+  - first:
+      213: 2417359071262554665
+    second: tutor3_140
+  - first:
+      213: 6352805424424131037
+    second: tutor3_141
+  - first:
+      213: -3095510406417095348
+    second: tutor3_142
+  - first:
+      213: 590597779389989573
+    second: tutor3_143
+  - first:
+      213: 8046326522733432466
+    second: tutor3_144
+  - first:
+      213: -8540554875745055666
+    second: tutor3_145
+  - first:
+      213: -7964793613796935834
+    second: tutor3_146
+  - first:
+      213: 4128283200910264005
+    second: tutor3_147
+  - first:
+      213: -923708953350017199
+    second: tutor3_148
+  - first:
+      213: -6056381186473754035
+    second: tutor3_149
+  - first:
+      213: -7092740470264837094
+    second: tutor3_150
+  - first:
+      213: -8188927881970965109
+    second: tutor3_151
+  - first:
+      213: -5677028099332552675
+    second: tutor3_152
+  - first:
+      213: 355181132854029841
+    second: tutor3_153
+  - first:
+      213: 5217386890091988096
+    second: tutor3_154
+  - first:
+      213: -2411119770176785532
+    second: tutor3_155
+  - first:
+      213: 5531090358985093114
+    second: tutor3_156
+  - first:
+      213: -3830033942451777336
+    second: tutor3_157
+  - first:
+      213: -1739716093966337283
+    second: tutor3_158
+  - first:
+      213: -1238456270056211959
+    second: tutor3_159
+  - first:
+      213: 8774259445145782378
+    second: tutor3_160
+  - first:
+      213: 5374905057555261086
+    second: tutor3_161
+  - first:
+      213: 39630429296344052
+    second: tutor3_162
+  - first:
+      213: -3010892265529240301
+    second: tutor3_163
+  - first:
+      213: -8943746612523756725
+    second: tutor3_164
+  - first:
+      213: -2062869023345213308
+    second: tutor3_165
+  - first:
+      213: 3463330798762013295
+    second: tutor3_166
+  - first:
+      213: 3795991958401995255
+    second: tutor3_167
+  - first:
+      213: -1914440164302121833
+    second: tutor3_168
+  - first:
+      213: -1788144711056555139
+    second: tutor3_169
+  - first:
+      213: 3494268801160254815
+    second: tutor3_170
+  - first:
+      213: -6748846188759745234
+    second: tutor3_171
+  - first:
+      213: -687282262203020239
+    second: tutor3_172
+  - first:
+      213: -1877544204996798926
+    second: tutor3_173
+  - first:
+      213: -7208556074509602502
+    second: tutor3_174
+  - first:
+      213: 8587171602684622159
+    second: tutor3_175
+  - first:
+      213: -8620929631402218170
+    second: tutor3_176
+  - first:
+      213: 1277226666855679834
+    second: tutor3_177
+  - first:
+      213: -7756164829560540964
+    second: tutor3_178
+  - first:
+      213: -3098625661638647831
+    second: tutor3_179
+  - first:
+      213: 1003858924482000044
+    second: tutor3_180
+  - first:
+      213: 8837713778610227382
+    second: tutor3_181
+  - first:
+      213: 5082436637581123347
+    second: tutor3_182
+  - first:
+      213: 5532263164929385861
+    second: tutor3_183
+  - first:
+      213: -5647681713994295581
+    second: tutor3_184
+  - first:
+      213: 7245506960492339057
+    second: tutor3_185
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: tutor3_0
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 758
+        width: 54
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e8833337d9cb33c0800000000000000
+      internalID: -4378684286573508379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_1
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 756
+        width: 36
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 889e06378bca124e0800000000000000
+      internalID: -2008134050620839544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_2
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 802
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e824b7335eb87c0a0800000000000000
+      internalID: -6861361690748173682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_3
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 757
+        width: 13
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8688b2430731536b0800000000000000
+      internalID: -5317322412408469400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_4
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 757
+        width: 43
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 229577eebb3638250800000000000000
+      internalID: 5945705591870019874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_5
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 802
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39caaa74afb3511d0800000000000000
+      internalID: -3380729999141458797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_6
+      rect:
+        serializedVersion: 2
+        x: 1238
+        y: 771
+        width: 24
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72f53e93ce73dbb70800000000000000
+      internalID: 8916344324986461991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_7
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 767
+        width: 50
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e657d6f5f0f1a3b20800000000000000
+      internalID: 3114836243166098798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_8
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 756
+        width: 37
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a6ec7404e36d61a0800000000000000
+      internalID: -6814680830162704730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_9
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 756
+        width: 38
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c28a6ce187522f20800000000000000
+      internalID: 3396373284519576262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_10
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 756
+        width: 34
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c549ba4ab65fe51a0800000000000000
+      internalID: -6818742943119338404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_11
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 757
+        width: 13
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6d7a0e60f36afe40800000000000000
+      internalID: 5690970963425525100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_12
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 756
+        width: 41
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ace45210f420c65e0800000000000000
+      internalID: -1915153203194409270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_13
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 757
+        width: 40
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73086c8ec97b8b610800000000000000
+      internalID: 1637260349097279543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_14
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 756
+        width: 34
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99475a3e75abcb050800000000000000
+      internalID: 5817729705300030617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_15
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 754
+        width: 56
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcec5a71dd1b05eb0800000000000000
+      internalID: -4733087645223760181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_16
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 756
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a61852e1785a4aca0800000000000000
+      internalID: -6006494003260456598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_17
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 757
+        width: 14
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a151ac9431256640800000000000000
+      internalID: 5072497065152565664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_18
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 756
+        width: 38
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdc0853a54ff22e10800000000000000
+      internalID: 2171578644904283356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_19
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 747
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97d348b02e827fa80800000000000000
+      internalID: -8433226825907028615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_20
+      rect:
+        serializedVersion: 2
+        x: 1258
+        y: 744
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4368c6a7f673133d0800000000000000
+      internalID: -3228738505913104844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_21
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 563
+        width: 107
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bab8ad8ac1c4cbc70800000000000000
+      internalID: 8988142642300357547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_22
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 641
+        width: 27
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10595f81ec0696590800000000000000
+      internalID: -7680501251205393151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_23
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 641
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f7db18f62e599d90800000000000000
+      internalID: -7090532616853792776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_24
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 641
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faa706674a463a830800000000000000
+      internalID: 4081216344851249839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_25
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 641
+        width: 20
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f115646319a484900800000000000000
+      internalID: 668866532205809951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_26
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 632
+        width: 42
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a6e73d091aaa4fa0800000000000000
+      internalID: -5815648944222902620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_27
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 641
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f157f0b1b9d5f49f0800000000000000
+      internalID: -482063714350041825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_28
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 642
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 423a24dbf13c60500800000000000000
+      internalID: 362191361136567076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_29
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 642
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24797c6c40c83bbf0800000000000000
+      internalID: -309749997215705278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_30
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 641
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 111551948f4781fe0800000000000000
+      internalID: -1218095089476873967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_31
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 632
+        width: 16
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d641488fef53d8d0800000000000000
+      internalID: -2822807059043367212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_32
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 664
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32a9a8d46ef7356c0800000000000000
+      internalID: -4155837404012701149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_33
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 641
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b2621425f03dde70800000000000000
+      internalID: 9141516648062280371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_34
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 641
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee4e5a039063d5a20800000000000000
+      internalID: 3052655535525848302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_35
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 642
+        width: 8
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d515019e77d030a90800000000000000
+      internalID: -7349015358276087459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_36
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 641
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46551008dfebe5c60800000000000000
+      internalID: 7808888799890593124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_37
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 641
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a203e2744ec52cff0800000000000000
+      internalID: -17349313039552470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_38
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 641
+        width: 8
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20e0432e70a076490800000000000000
+      internalID: -7753217204518908414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_39
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 642
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5810b88f539cfa930800000000000000
+      internalID: 4156762214726566277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_40
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 641
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2b3e6adaeb0a96e0800000000000000
+      internalID: -1830137195257775314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_41
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 641
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2b1bccbad7d87500800000000000000
+      internalID: 394302301865188140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_42
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 664
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be982151332a6e7d0800000000000000
+      internalID: -2889443770631026197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_43
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 642
+        width: 8
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd0a89f5aa773dd50800000000000000
+      internalID: 6760879039245230299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_44
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 544
+        width: 103
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50e4224cc5b28a600800000000000000
+      internalID: 479681037742525957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_45
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 590
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 532c20be251a47720800000000000000
+      internalID: 2843074642279842357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_46
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 590
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd96b01a5441d4940800000000000000
+      internalID: 5281900227262638555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_47
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 612
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ede65cdf4d6926ab0800000000000000
+      internalID: -5016281193402503458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_48
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 612
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba472e2e8ad9da2e0800000000000000
+      internalID: -2112859301480336213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_49
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 589
+        width: 20
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccdb459639ccb94a0800000000000000
+      internalID: -6585445096599798324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_50
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 590
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52e6eaa1e952c1370800000000000000
+      internalID: 8294545974692310565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_51
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 596
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f3fc3ac9e195a1a0800000000000000
+      internalID: -6798867629139495951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_52
+      rect:
+        serializedVersion: 2
+        x: 1313
+        y: 596
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6b606332543a0b50800000000000000
+      internalID: 6560113334872468331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_53
+      rect:
+        serializedVersion: 2
+        x: 1335
+        y: 595
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4aeaff695c4e12a0800000000000000
+      internalID: -6764885643249391026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_54
+      rect:
+        serializedVersion: 2
+        x: 1353
+        y: 595
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7efb490ae406f3ef0800000000000000
+      internalID: -126276373725265945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_55
+      rect:
+        serializedVersion: 2
+        x: 1374
+        y: 595
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f64fe91cbf644a180800000000000000
+      internalID: -9105074499537144721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_56
+      rect:
+        serializedVersion: 2
+        x: 1394
+        y: 595
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21a5fff1ec9a31b30800000000000000
+      internalID: 4256932775560436242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_57
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 618
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7033078c9a2cc1bb0800000000000000
+      internalID: -4963878654801071353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_58
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 596
+        width: 8
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ee11a152aeaa16a0800000000000000
+      internalID: -6477673101841588508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_59
+      rect:
+        serializedVersion: 2
+        x: 1423
+        y: 596
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf2c6de4bd181bea0800000000000000
+      internalID: -5858758861311786244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_60
+      rect:
+        serializedVersion: 2
+        x: 1443
+        y: 595
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 008c71f5250217b70800000000000000
+      internalID: 8894926277188241408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_61
+      rect:
+        serializedVersion: 2
+        x: 1463
+        y: 595
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6ba0c63c5bc78780800000000000000
+      internalID: -8680746159817315473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_62
+      rect:
+        serializedVersion: 2
+        x: 1499
+        y: 586
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b36cb737067452e0800000000000000
+      internalID: -2137954149722201161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_63
+      rect:
+        serializedVersion: 2
+        x: 1519
+        y: 595
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f228e48de8279fb0800000000000000
+      internalID: -4641195890379840781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_64
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 596
+        width: 8
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f59ea1f2b8f911e0800000000000000
+      internalID: -2226475093315381774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_65
+      rect:
+        serializedVersion: 2
+        x: 1541
+        y: 618
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37d18625d020cab30800000000000000
+      internalID: 4299814000472366451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_66
+      rect:
+        serializedVersion: 2
+        x: 1549
+        y: 595
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01ad1a7893227b930800000000000000
+      internalID: 4158830411383953936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_67
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 589
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b9d6ca1dc4853e70800000000000000
+      internalID: 9094321038996986297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_68
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 589
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b13aafb6d67893300800000000000000
+      internalID: 232365759819064091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_69
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 589
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 584bf15461d4b3b00800000000000000
+      internalID: 809325316087460997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_70
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 580
+        width: 41
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2ebb1b7cbac26c20800000000000000
+      internalID: 3198341596254551599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_71
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 580
+        width: 23
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6235ef1d0721a110800000000000000
+      internalID: 1270339507218362990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_72
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 589
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c2e623d6fc4a7820800000000000000
+      internalID: 2916728331664024265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_73
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 580
+        width: 41
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b64f8c6b5b9d74990800000000000000
+      internalID: -7401708088081189781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_74
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 590
+        width: 8
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34b5d9e46c7ab4020800000000000000
+      internalID: 2327138102631291715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_75
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 588
+        width: 29
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8828f52f355b9f840800000000000000
+      internalID: 5258433412085023368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_76
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 590
+        width: 8
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aea174eafc87cc640800000000000000
+      internalID: 5101585311281388266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_77
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 589
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e81e64e5b0ae9c10800000000000000
+      internalID: 2062262382464211177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_78
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 589
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25c08400db3f8ab90800000000000000
+      internalID: -7230261208664241070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_79
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 584
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0341bc9bdcfe00450800000000000000
+      internalID: 6053101566050374704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_80
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 589
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5938ddac68f88a00800000000000000
+      internalID: 759129682868713822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_81
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 589
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c052963951f4069c0800000000000000
+      internalID: -3936059120235764468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_82
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 393
+        width: 129
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b03f6071590a16cf0800000000000000
+      internalID: -260750741213875445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_83
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 538
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8195ba8de416509c0800000000000000
+      internalID: -3961653305932031720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_84
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 537
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c50b62b6aad4d250800000000000000
+      internalID: 5968635815665534404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_85
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 538
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b850bd43247140c0800000000000000
+      internalID: -4593262449965115212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_86
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 537
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea7106b05d7e305c0800000000000000
+      internalID: -4250298721102719058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_87
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 538
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d9b280161b8aa3a0800000000000000
+      internalID: -6653352572603942444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_88
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 544
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 503a4b59ce3cad9f0800000000000000
+      internalID: -442826192451230971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_89
+      rect:
+        serializedVersion: 2
+        x: 1307
+        y: 544
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c9a6eef3cdc19cf0800000000000000
+      internalID: -247190262849820224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_90
+      rect:
+        serializedVersion: 2
+        x: 1329
+        y: 544
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c03e55cee62ee1f30800000000000000
+      internalID: 4548321639730111244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_91
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 543
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b152b1dd5d0e15600800000000000000
+      internalID: 455392246483330331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_92
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 543
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f339cdd58ac508e0800000000000000
+      internalID: -1727752205726305288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_93
+      rect:
+        serializedVersion: 2
+        x: 1393
+        y: 543
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a655b0b5f4514ae0800000000000000
+      internalID: -1566877781139827035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_94
+      rect:
+        serializedVersion: 2
+        x: 1413
+        y: 534
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 210d03dac1afea2d0800000000000000
+      internalID: -3265397678725345262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_95
+      rect:
+        serializedVersion: 2
+        x: 1435
+        y: 566
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a67c83c2e78a1ef00800000000000000
+      internalID: 1144381040190080874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_96
+      rect:
+        serializedVersion: 2
+        x: 1435
+        y: 544
+        width: 8
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62ed143f4e9daf300800000000000000
+      internalID: 286781103648398886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_97
+      rect:
+        serializedVersion: 2
+        x: 1444
+        y: 543
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a20adae8060739790800000000000000
+      internalID: -7524546992393052118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_98
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 543
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6760df09d6e921f70800000000000000
+      internalID: 9156555185818764918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_99
+      rect:
+        serializedVersion: 2
+        x: 1485
+        y: 543
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8355b192f0ecb4b0800000000000000
+      internalID: -5423212518829632628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_100
+      rect:
+        serializedVersion: 2
+        x: 1505
+        y: 534
+        width: 42
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1e450fb98d676530800000000000000
+      internalID: 3848164844994121247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_101
+      rect:
+        serializedVersion: 2
+        x: 1545
+        y: 543
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdd0a1b3545ed6a00800000000000000
+      internalID: 751508798347808219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_102
+      rect:
+        serializedVersion: 2
+        x: 1566
+        y: 543
+        width: 9
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 168c70df62d8511c0800000000000000
+      internalID: -4533562251285116831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_103
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 528
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cb56fc2ae7d5ccb0800000000000000
+      internalID: -4844228423390438460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_104
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 538
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92edf7856d0f1e440800000000000000
+      internalID: 4963513067737439785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_105
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 537
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aed24a18e3af1980800000000000000
+      internalID: -8565947748967063900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_106
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 538
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6fa1e6ff93e22b90800000000000000
+      internalID: -7267996572441268371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_107
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 537
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 346311b6215d48380800000000000000
+      internalID: -8969810282732767677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_108
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 537
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ec4f744d7a3532e0800000000000000
+      internalID: -2146745337677656861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_109
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 537
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ade6bb7bf0c9077b0800000000000000
+      internalID: -5228507576056189222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_110
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 537
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e783318089b033e70800000000000000
+      internalID: 9093624820189575294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_111
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 537
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8a95f3a98e07a350800000000000000
+      internalID: 6027802610582788747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_112
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 528
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db331bf6aeae945c0800000000000000
+      internalID: -4230592082320739395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_113
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 538
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fe297812b55a0000800000000000000
+      internalID: 2908973170241266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_114
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 537
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d4a910e439b23ac0800000000000000
+      internalID: -3876832692463360810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_115
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 537
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 146b47af865ecaff0800000000000000
+      internalID: -23391659002382783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_116
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 538
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0062f8afa290cc970800000000000000
+      internalID: 8776399854035215872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_117
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 537
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d77fc522bc7ef22b0800000000000000
+      internalID: -5607008151412082819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_118
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 538
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fd90bccb38aa14e0800000000000000
+      internalID: -2010109308876841481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_119
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 485
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8038e91614105d10800000000000000
+      internalID: 2112210310393245836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_120
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 486
+        width: 8
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16303883ae53adae0800000000000000
+      internalID: -1523846243824762015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_121
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 508
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c2c77c9fafdd6510800000000000000
+      internalID: 1544136192595313352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_122
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 508
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 100360d4f98316500800000000000000
+      internalID: 387653299773779969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_123
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 486
+        width: 8
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9007a7540bd4b3f60800000000000000
+      internalID: 8015085381311164425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_124
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 485
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 091f101db707a53c0800000000000000
+      internalID: -4370056811319791216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_125
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 485
+        width: 8
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a836a80de50d8cc0800000000000000
+      internalID: -3707300402645550942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_126
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 490
+        width: 26
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dafbc60c72bacf80800000000000000
+      internalID: -8085453935230584108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_127
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 491
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b60a7fc0319128d80800000000000000
+      internalID: -8250003997776699285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_128
+      rect:
+        serializedVersion: 2
+        x: 1275
+        y: 482
+        width: 41
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e58a45bb6743a0160800000000000000
+      internalID: 6992459055999789150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_129
+      rect:
+        serializedVersion: 2
+        x: 1315
+        y: 491
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd6a0e0d906fcb530800000000000000
+      internalID: 3872240301651306204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_130
+      rect:
+        serializedVersion: 2
+        x: 1335
+        y: 491
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8c62adc985436e70800000000000000
+      internalID: 9107199329636084874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_131
+      rect:
+        serializedVersion: 2
+        x: 1371
+        y: 491
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a964cb35de62ac1a0800000000000000
+      internalID: -6788570687553648998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_132
+      rect:
+        serializedVersion: 2
+        x: 1389
+        y: 491
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d943f8d506afd47a0800000000000000
+      internalID: -6391177004375395171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_133
+      rect:
+        serializedVersion: 2
+        x: 1410
+        y: 490
+        width: 30
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5d3ef9be9e471ab0800000000000000
+      internalID: -5037471214558364326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_134
+      rect:
+        serializedVersion: 2
+        x: 1439
+        y: 482
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 553cc39353b2ea220800000000000000
+      internalID: 2498982350830748501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_135
+      rect:
+        serializedVersion: 2
+        x: 1459
+        y: 491
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8596790a8d67fb940800000000000000
+      internalID: 5314096758099765592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_136
+      rect:
+        serializedVersion: 2
+        x: 1481
+        y: 492
+        width: 8
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 874e358a56d405550800000000000000
+      internalID: 6147498590371832952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_137
+      rect:
+        serializedVersion: 2
+        x: 1482
+        y: 514
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cd7091ad14fd6e90800000000000000
+      internalID: -7030695035153646136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_138
+      rect:
+        serializedVersion: 2
+        x: 1507
+        y: 490
+        width: 29
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e0500547ed89ec40800000000000000
+      internalID: 5542116840890716393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_139
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 492
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e90f185665c68330800000000000000
+      internalID: 3712871986169317862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_140
+      rect:
+        serializedVersion: 2
+        x: 1557
+        y: 491
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92a3c21844f2c8120800000000000000
+      internalID: 2417359071262554665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_141
+      rect:
+        serializedVersion: 2
+        x: 1574
+        y: 491
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd999f9ffd2b92850800000000000000
+      internalID: 6352805424424131037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_142
+      rect:
+        serializedVersion: 2
+        x: 1596
+        y: 491
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c45ebf2afa98a05d0800000000000000
+      internalID: -3095510406417095348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_143
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 485
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c2ccad1d89323800800000000000000
+      internalID: 590597779389989573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_144
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 485
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29e8456575b4aaf60800000000000000
+      internalID: 8046326522733432466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_145
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 485
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4c4c7e179ad97980800000000000000
+      internalID: -8540554875745055666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_146
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 476
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6677554586e577190800000000000000
+      internalID: -7964793613796935834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_147
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 486
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c6087ad2bb9a4930800000000000000
+      internalID: 4128283200910264005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_148
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 485
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15f69b7d9935e23f0800000000000000
+      internalID: -923708953350017199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_149
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 476
+        width: 60
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d428fd3266963fba0800000000000000
+      internalID: -6056381186473754035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_150
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 485
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1cc3d90f16819d90800000000000000
+      internalID: -7092740470264837094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_151
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 485
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8524d76a751b5e80800000000000000
+      internalID: -8188927881970965109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_152
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 485
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d184f5795052731b0800000000000000
+      internalID: -5677028099332552675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_153
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 486
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11e6fa6cb5bdde400800000000000000
+      internalID: 355181132854029841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_154
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 485
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08486bfcbb1e76840800000000000000
+      internalID: 5217386890091988096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_155
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 485
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 483f0bbf75bf98ed0800000000000000
+      internalID: -2411119770176785532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_156
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 485
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: affe4e3606162cc40800000000000000
+      internalID: 5531090358985093114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_157
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 486
+        width: 8
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c01976fb6cf8dac0800000000000000
+      internalID: -3830033942451777336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_158
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 476
+        width: 17
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfa3b111e694bd7e0800000000000000
+      internalID: -1739716093966337283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_159
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 485
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90ab171859e10dee0800000000000000
+      internalID: -1238456270056211959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_160
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 484
+        width: 29
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a68c7033a7e64c970800000000000000
+      internalID: 8774259445145782378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_161
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 485
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9628012caf779a40800000000000000
+      internalID: 5374905057555261086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_162
+      rect:
+        serializedVersion: 2
+        x: 1619
+        y: 486
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fb318c5aabcc8000800000000000000
+      internalID: 39630429296344052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_163
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 149
+        width: 575
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3159828df692736d0800000000000000
+      internalID: -3010892265529240301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_164
+      rect:
+        serializedVersion: 2
+        x: 1225
+        y: 439
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b431b6787dd61e380800000000000000
+      internalID: -8943746612523756725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_165
+      rect:
+        serializedVersion: 2
+        x: 1245
+        y: 439
+        width: 20
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4800a558d873f53e0800000000000000
+      internalID: -2062869023345213308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_166
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 439
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6231ef0309301030800000000000000
+      internalID: 3463330798762013295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_167
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 439
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f15acaf2921ea430800000000000000
+      internalID: 3795991958401995255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_168
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 439
+        width: 20
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 794180f40da8e65e0800000000000000
+      internalID: -1914440164302121833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_169
+      rect:
+        serializedVersion: 2
+        x: 1337
+        y: 439
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d730b7afbdb3f27e0800000000000000
+      internalID: -1788144711056555139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_170
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 440
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5513e216f22e7030800000000000000
+      internalID: 3494268801160254815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_171
+      rect:
+        serializedVersion: 2
+        x: 1377
+        y: 439
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2df933f5284752a0800000000000000
+      internalID: -6748846188759745234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_172
+      rect:
+        serializedVersion: 2
+        x: 1397
+        y: 438
+        width: 30
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13c46f48c684676f0800000000000000
+      internalID: -687282262203020239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_173
+      rect:
+        serializedVersion: 2
+        x: 1426
+        y: 439
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23692134e7f91f5e0800000000000000
+      internalID: -1877544204996798926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_174
+      rect:
+        serializedVersion: 2
+        x: 1461
+        y: 439
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a31fe5b517016fb90800000000000000
+      internalID: -7208556074509602502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_175
+      rect:
+        serializedVersion: 2
+        x: 1483
+        y: 440
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f45b65b6313cb2770800000000000000
+      internalID: 8587171602684622159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_176
+      rect:
+        serializedVersion: 2
+        x: 1502
+        y: 439
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64da1a60d2e4c5880800000000000000
+      internalID: -8620929631402218170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_177
+      rect:
+        serializedVersion: 2
+        x: 1523
+        y: 439
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a57c69fe2ee99b110800000000000000
+      internalID: 1277226666855679834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_178
+      rect:
+        serializedVersion: 2
+        x: 1558
+        y: 439
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd07aa27e219c5490800000000000000
+      internalID: -7756164829560540964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_179
+      rect:
+        serializedVersion: 2
+        x: 1577
+        y: 440
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ef5e12c0687ff4d0800000000000000
+      internalID: -3098625661638647831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_180
+      rect:
+        serializedVersion: 2
+        x: 1598
+        y: 430
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca4fa568f5c6eed00800000000000000
+      internalID: 1003858924482000044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_181
+      rect:
+        serializedVersion: 2
+        x: 1619
+        y: 440
+        width: 8
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b843a08bddd5aa70800000000000000
+      internalID: 8837713778610227382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_182
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 462
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31f1478a131788640800000000000000
+      internalID: 5082436637581123347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_183
+      rect:
+        serializedVersion: 2
+        x: 1628
+        y: 439
+        width: 9
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 585289d890c86cc40800000000000000
+      internalID: 5532263164929385861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_184
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 334
+        width: 165
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e696e067676f91b0800000000000000
+      internalID: -5647681713994295581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutor3_185
+      rect:
+        serializedVersion: 2
+        x: 1273
+        y: 281
+        width: 294
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17f14c531363d8460800000000000000
+      internalID: 7245506960492339057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      tutor3_0: -4378684286573508379
+      tutor3_1: -2008134050620839544
+      tutor3_10: -6818742943119338404
+      tutor3_100: 3848164844994121247
+      tutor3_101: 751508798347808219
+      tutor3_102: -4533562251285116831
+      tutor3_103: -4844228423390438460
+      tutor3_104: 4963513067737439785
+      tutor3_105: -8565947748967063900
+      tutor3_106: -7267996572441268371
+      tutor3_107: -8969810282732767677
+      tutor3_108: -2146745337677656861
+      tutor3_109: -5228507576056189222
+      tutor3_11: 5690970963425525100
+      tutor3_110: 9093624820189575294
+      tutor3_111: 6027802610582788747
+      tutor3_112: -4230592082320739395
+      tutor3_113: 2908973170241266
+      tutor3_114: -3876832692463360810
+      tutor3_115: -23391659002382783
+      tutor3_116: 8776399854035215872
+      tutor3_117: -5607008151412082819
+      tutor3_118: -2010109308876841481
+      tutor3_119: 2112210310393245836
+      tutor3_12: -1915153203194409270
+      tutor3_120: -1523846243824762015
+      tutor3_121: 1544136192595313352
+      tutor3_122: 387653299773779969
+      tutor3_123: 8015085381311164425
+      tutor3_124: -4370056811319791216
+      tutor3_125: -3707300402645550942
+      tutor3_126: -8085453935230584108
+      tutor3_127: -8250003997776699285
+      tutor3_128: 6992459055999789150
+      tutor3_129: 3872240301651306204
+      tutor3_13: 1637260349097279543
+      tutor3_130: 9107199329636084874
+      tutor3_131: -6788570687553648998
+      tutor3_132: -6391177004375395171
+      tutor3_133: -5037471214558364326
+      tutor3_134: 2498982350830748501
+      tutor3_135: 5314096758099765592
+      tutor3_136: 6147498590371832952
+      tutor3_137: -7030695035153646136
+      tutor3_138: 5542116840890716393
+      tutor3_139: 3712871986169317862
+      tutor3_14: 5817729705300030617
+      tutor3_140: 2417359071262554665
+      tutor3_141: 6352805424424131037
+      tutor3_142: -3095510406417095348
+      tutor3_143: 590597779389989573
+      tutor3_144: 8046326522733432466
+      tutor3_145: -8540554875745055666
+      tutor3_146: -7964793613796935834
+      tutor3_147: 4128283200910264005
+      tutor3_148: -923708953350017199
+      tutor3_149: -6056381186473754035
+      tutor3_15: -4733087645223760181
+      tutor3_150: -7092740470264837094
+      tutor3_151: -8188927881970965109
+      tutor3_152: -5677028099332552675
+      tutor3_153: 355181132854029841
+      tutor3_154: 5217386890091988096
+      tutor3_155: -2411119770176785532
+      tutor3_156: 5531090358985093114
+      tutor3_157: -3830033942451777336
+      tutor3_158: -1739716093966337283
+      tutor3_159: -1238456270056211959
+      tutor3_16: -6006494003260456598
+      tutor3_160: 8774259445145782378
+      tutor3_161: 5374905057555261086
+      tutor3_162: 39630429296344052
+      tutor3_163: -3010892265529240301
+      tutor3_164: -8943746612523756725
+      tutor3_165: -2062869023345213308
+      tutor3_166: 3463330798762013295
+      tutor3_167: 3795991958401995255
+      tutor3_168: -1914440164302121833
+      tutor3_169: -1788144711056555139
+      tutor3_17: 5072497065152565664
+      tutor3_170: 3494268801160254815
+      tutor3_171: -6748846188759745234
+      tutor3_172: -687282262203020239
+      tutor3_173: -1877544204996798926
+      tutor3_174: -7208556074509602502
+      tutor3_175: 8587171602684622159
+      tutor3_176: -8620929631402218170
+      tutor3_177: 1277226666855679834
+      tutor3_178: -7756164829560540964
+      tutor3_179: -3098625661638647831
+      tutor3_18: 2171578644904283356
+      tutor3_180: 1003858924482000044
+      tutor3_181: 8837713778610227382
+      tutor3_182: 5082436637581123347
+      tutor3_183: 5532263164929385861
+      tutor3_184: -5647681713994295581
+      tutor3_185: 7245506960492339057
+      tutor3_19: -8433226825907028615
+      tutor3_2: -6861361690748173682
+      tutor3_20: -3228738505913104844
+      tutor3_21: 8988142642300357547
+      tutor3_22: -7680501251205393151
+      tutor3_23: -7090532616853792776
+      tutor3_24: 4081216344851249839
+      tutor3_25: 668866532205809951
+      tutor3_26: -5815648944222902620
+      tutor3_27: -482063714350041825
+      tutor3_28: 362191361136567076
+      tutor3_29: -309749997215705278
+      tutor3_3: -5317322412408469400
+      tutor3_30: -1218095089476873967
+      tutor3_31: -2822807059043367212
+      tutor3_32: -4155837404012701149
+      tutor3_33: 9141516648062280371
+      tutor3_34: 3052655535525848302
+      tutor3_35: -7349015358276087459
+      tutor3_36: 7808888799890593124
+      tutor3_37: -17349313039552470
+      tutor3_38: -7753217204518908414
+      tutor3_39: 4156762214726566277
+      tutor3_4: 5945705591870019874
+      tutor3_40: -1830137195257775314
+      tutor3_41: 394302301865188140
+      tutor3_42: -2889443770631026197
+      tutor3_43: 6760879039245230299
+      tutor3_44: 479681037742525957
+      tutor3_45: 2843074642279842357
+      tutor3_46: 5281900227262638555
+      tutor3_47: -5016281193402503458
+      tutor3_48: -2112859301480336213
+      tutor3_49: -6585445096599798324
+      tutor3_5: -3380729999141458797
+      tutor3_50: 8294545974692310565
+      tutor3_51: -6798867629139495951
+      tutor3_52: 6560113334872468331
+      tutor3_53: -6764885643249391026
+      tutor3_54: -126276373725265945
+      tutor3_55: -9105074499537144721
+      tutor3_56: 4256932775560436242
+      tutor3_57: -4963878654801071353
+      tutor3_58: -6477673101841588508
+      tutor3_59: -5858758861311786244
+      tutor3_6: 8916344324986461991
+      tutor3_60: 8894926277188241408
+      tutor3_61: -8680746159817315473
+      tutor3_62: -2137954149722201161
+      tutor3_63: -4641195890379840781
+      tutor3_64: -2226475093315381774
+      tutor3_65: 4299814000472366451
+      tutor3_66: 4158830411383953936
+      tutor3_67: 9094321038996986297
+      tutor3_68: 232365759819064091
+      tutor3_69: 809325316087460997
+      tutor3_7: 3114836243166098798
+      tutor3_70: 3198341596254551599
+      tutor3_71: 1270339507218362990
+      tutor3_72: 2916728331664024265
+      tutor3_73: -7401708088081189781
+      tutor3_74: 2327138102631291715
+      tutor3_75: 5258433412085023368
+      tutor3_76: 5101585311281388266
+      tutor3_77: 2062262382464211177
+      tutor3_78: -7230261208664241070
+      tutor3_79: 6053101566050374704
+      tutor3_8: -6814680830162704730
+      tutor3_80: 759129682868713822
+      tutor3_81: -3936059120235764468
+      tutor3_82: -260750741213875445
+      tutor3_83: -3961653305932031720
+      tutor3_84: 5968635815665534404
+      tutor3_85: -4593262449965115212
+      tutor3_86: -4250298721102719058
+      tutor3_87: -6653352572603942444
+      tutor3_88: -442826192451230971
+      tutor3_89: -247190262849820224
+      tutor3_9: 3396373284519576262
+      tutor3_90: 4548321639730111244
+      tutor3_91: 455392246483330331
+      tutor3_92: -1727752205726305288
+      tutor3_93: -1566877781139827035
+      tutor3_94: -3265397678725345262
+      tutor3_95: 1144381040190080874
+      tutor3_96: 286781103648398886
+      tutor3_97: -7524546992393052118
+      tutor3_98: 9156555185818764918
+      tutor3_99: -5423212518829632628
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

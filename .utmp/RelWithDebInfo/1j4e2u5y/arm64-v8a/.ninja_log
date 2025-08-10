@@ -1,0 +1,23 @@
+# ninja log v5
+28	4085	7714219376164769	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	edcb45a87ba2f893
+149	1176	7714219347099329	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	1f36f19bd1df18a1
+76	3251	7714219367831709	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	dbdf9eba32281a40
+1179	1645	7714219351261196	D:/aritso-market/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/1j4e2u5y/obj/arm64-v8a/libswappywrapper.so	69a6f63a15cca008
+42	3264	7714219367954089	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	6185f0972eb7adc0
+1	3484	7714219370203651	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	5bbff0a65966d67f
+93	3345	7714219368823526	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	590fdc44b7241198
+130	3909	7714219374510283	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	7885ee6255a2f3bc
+15	3358	7714219368959889	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	d3caacf20e5219dc
+56	3889	7714219374254171	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	1f8999b6aec1e75f
+4086	4261	7714219378038786	D:/aritso-market/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/1j4e2u5y/obj/arm64-v8a/libgame.so	5afba4f5de2c2561
+90	377	7714253381259278	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	1f36f19bd1df18a1
+377	591	7714253383062168	D:/aritso-market/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/1j4e2u5y/obj/arm64-v8a/libswappywrapper.so	69a6f63a15cca008
+60	1672	7714253394107653	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	dbdf9eba32281a40
+44	1696	7714253394373628	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	6185f0972eb7adc0
+69	1752	7714253394927204	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	590fdc44b7241198
+25	1760	7714253395002541	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	d3caacf20e5219dc
+37	1818	7714253395596305	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	5bbff0a65966d67f
+80	1878	7714253396225673	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	7885ee6255a2f3bc
+51	2066	7714253398107202	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	1f8999b6aec1e75f
+17	2169	7714253399127965	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	edcb45a87ba2f893
+2169	2272	7714253400183081	D:/aritso-market/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/1j4e2u5y/obj/arm64-v8a/libgame.so	5afba4f5de2c2561

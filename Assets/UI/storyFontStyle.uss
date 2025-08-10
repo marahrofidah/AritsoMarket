@@ -1,0 +1,7 @@
+.story-text {
+    font-size: 25px;
+    color: black;
+    white-space: normal;
+    overflow: hidden;
+    -unity-font-definition: url("project://database/Assets/Sprites/DynaPuff-VariableFont_wdth,wght.ttf?fileID=12800000&guid=d1d30259c708a0940b4eb4e90e222191&type=3#DynaPuff-VariableFont_wdth,wght");
+}

@@ -1,0 +1,8 @@
+D:/aritso-market/.utmp/RelWithDebInfo/1j4e2u5y/armeabi-v7a/CMakeFiles/edit_cache.dir
+D:/aritso-market/.utmp/RelWithDebInfo/1j4e2u5y/armeabi-v7a/CMakeFiles/rebuild_cache.dir
+D:/aritso-market/.utmp/RelWithDebInfo/1j4e2u5y/armeabi-v7a/GameActivity/CMakeFiles/game.dir
+D:/aritso-market/.utmp/RelWithDebInfo/1j4e2u5y/armeabi-v7a/GameActivity/CMakeFiles/edit_cache.dir
+D:/aritso-market/.utmp/RelWithDebInfo/1j4e2u5y/armeabi-v7a/GameActivity/CMakeFiles/rebuild_cache.dir
+D:/aritso-market/.utmp/RelWithDebInfo/1j4e2u5y/armeabi-v7a/FramePacing/CMakeFiles/swappywrapper.dir
+D:/aritso-market/.utmp/RelWithDebInfo/1j4e2u5y/armeabi-v7a/FramePacing/CMakeFiles/edit_cache.dir
+D:/aritso-market/.utmp/RelWithDebInfo/1j4e2u5y/armeabi-v7a/FramePacing/CMakeFiles/rebuild_cache.dir
